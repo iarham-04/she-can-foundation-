@@ -1,0 +1,6 @@
+{
+  "name": "She Can Foundation",
+  "description": "Empowering underprivileged girls in India through free sanitary pads, hygiene workshops, advocacy, and volunteering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
